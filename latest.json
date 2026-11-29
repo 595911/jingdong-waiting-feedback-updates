@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "extensionId": "fjmkhpmmfmekfhffkgjgjcnmgkhblcfj",
-  "packagePath": "releases/v1.9.1/extension.zip.enc",
-  "zipSha256": "b6e94cc6eff3990fe71f9c3a19e06f17b92ed0053e1a35a607fa1e6177ac0edb",
-  "cipherSha256": "bf8b9dffb48b71832504f318fcd3b5252ab11bed8bfce24a84557d186ff757ba"
+  "packagePath": "releases/v1.9.2/extension.zip.enc",
+  "zipSha256": "fb1dbb103e8372ab470d0acb030054e6b4bf7732846acc22a7370dd8f9ebf008",
+  "cipherSha256": "9f52c30d53c15d90b798a73861224d8d7c2b4293a7d5d5baddadb0291587d97c"
 }
