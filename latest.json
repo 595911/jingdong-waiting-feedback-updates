@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "extensionId": "fjmkhpmmfmekfhffkgjgjcnmgkhblcfj",
-  "packagePath": "releases/v2.1.0/extension.zip.enc",
-  "zipSha256": "ce1c717d84f01d6c6147ca0d934ad1d76a0625de8ab63910ef9a16dc0e47fcb0",
-  "cipherSha256": "1b067a1e020280ced664ea1dd05bf762a76e05eb4e6344760e7341d703674f7b",
-  "signature": "v8neDzO6KbdLx07xINKGC8vBjEErVkNNWshVpu82VjmxGxQlTy0G3r0s5FgjN8ki29Pl3LxoTWLwrwnCjlZKCQ=="
+  "packagePath": "releases/v2.1.1/extension.zip.enc",
+  "zipSha256": "37a862979cbe5ec151a7e4780f03a84bd3d6ef1b5a0f599d9d6ff55da2c1c1a5",
+  "cipherSha256": "1069a5621e4f0fbdeb23397fd267103e4238ebb2f9bba057a586d46d24e848ea",
+  "signature": "2nb2/Tv7s0x5t12674DWpBvnQucP9eXBzsbzcRXsXrSvGoS2Q459QSViRCIlJ1/LG9oiq//+xOOMYFFWhUVCCw=="
 }
